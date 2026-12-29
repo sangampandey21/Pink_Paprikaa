@@ -132,3 +132,16 @@ footer {
 footer p {
     margin: 10px;
 }
+/* Responsive layout and visible keyboard focus */
+.demo-notice { background:#f9e0e5; color:#5b2538; padding:10px 18px; text-align:center; font-size:.85rem; }
+header { background:#ad3456; }
+nav { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:8px; }
+nav a { margin:0 6px; }
+main a { color:#96304c; }
+nav a[aria-current="page"] { text-decoration:underline; text-underline-offset:5px; }
+a:focus-visible { outline:3px solid #94304d; outline-offset:4px; }
+header a:focus-visible,footer a:focus-visible { outline-color:white; }
+section img { display:block; margin:20px auto; max-height:420px; object-fit:contain; }
+main table { font-size:.9rem; }
+main article { border:1px solid #f1d1da; box-shadow:0 6px 20px #8c34510b; }
+@media (max-width:480px) { main { width:95%; } header h1 {font-size:32px;} section {padding:24px 12px;} th,td {padding:6px;} }
